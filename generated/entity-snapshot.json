@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-11-30T08:12:11.595Z",
+  "synced_at": "2026-12-01T08:13:41.267Z",
   "sync_auth": "pat",
   "repo_count": 125,
   "repo_counts": {
@@ -21,7 +21,7 @@
     },
     "active_repo": {
       "name": "97115104",
-      "at": "2026-11-29T08:09:14Z"
+      "at": "2026-11-30T08:12:13Z"
     },
     "oldest_repo": {
       "name": "ferris-slack-bot-handler",
@@ -98,6 +98,11 @@
       "repo": "97115104",
       "commits": [
         {
+          "sha": "04a13eb",
+          "message": "[profile-sync] update generated profile artifacts",
+          "at": "2026-11-30T08:12:12Z"
+        },
+        {
           "sha": "858b939",
           "message": "[profile-sync] update generated profile artifacts",
           "at": "2026-11-29T08:09:13Z"
@@ -106,11 +111,6 @@
           "sha": "660d1ef",
           "message": "[profile-sync] update generated profile artifacts",
           "at": "2026-11-28T08:08:31Z"
-        },
-        {
-          "sha": "acb3e11",
-          "message": "[profile-sync] update generated profile artifacts",
-          "at": "2026-11-27T08:09:59Z"
         }
       ],
       "more": 27
@@ -162,8 +162,8 @@
     "peak_hour_pt": 15,
     "peak_day_pt": "Tue",
     "hours_pt": [
-      126,
-      104,
+      127,
+      103,
       90,
       74,
       33,
@@ -189,14 +189,14 @@
     ],
     "days_pt": [
       176,
-      318,
+      319,
       353,
       345,
       282,
       317,
-      264
+      263
     ],
-    "latest": "2026-11-29T08:09:13.000Z",
+    "latest": "2026-11-30T08:12:12.000Z",
     "earliest": "2013-10-11T20:59:34.000Z",
     "sample_size": 2055,
     "commits_7d": 6,
@@ -211,13 +211,13 @@
       "name": "JavaScript",
       "repo": "97115104",
       "bytes": 65702,
-      "pushed_at": "2026-11-29T08:09:14Z"
+      "pushed_at": "2026-11-30T08:12:13Z"
     },
     {
       "name": "Shell",
       "repo": "97115104",
       "bytes": 465,
-      "pushed_at": "2026-11-29T08:09:14Z"
+      "pushed_at": "2026-11-30T08:12:13Z"
     },
     {
       "name": "TypeScript",
@@ -275,7 +275,7 @@
     },
     {
       "name": "Python",
-      "bytes": 2676280
+      "bytes": 2657942
     },
     {
       "name": "Shell",
